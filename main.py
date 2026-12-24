@@ -22,7 +22,9 @@ where the plaster has given up and the brick shows through.
 Writes exactly two lines to entry.txt: line one is the reusable
 prompt, line two names the forced detail. No title, no quotes, no
 commentary, no trailing newline. The whole file is 133 characters,
-inside the sealed gate of 1 to 140 characters total.
+inside the sealed gate of 1 to 140 characters total — the gate
+counts both lines together, so the prompt leaves room for the
+detail it forces instead of spending all 140 on itself.
 """
 
 import os
